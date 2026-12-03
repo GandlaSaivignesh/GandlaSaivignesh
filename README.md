@@ -8,11 +8,23 @@
 
 📍 Hyderabad, Telangana, India
 
-\<a href="mailto\:gandlasaivignesh\@gmail.com">Email\</a>  • 
-\<a href="[https://www.linkedin.com/in/gandla-saivignesh-b36a46301](https://www.linkedin.com/in/gandla-saivignesh-b36a46301)">LinkedIn\</a>  • 
-\<a href="[https://saivignesh-ai-portfoli.netlify.app/](https://saivignesh-ai-portfoli.netlify.app/)">Portfolio\</a>
+```html
+<div align="center">
 
-\</div>
+<a href="mailto:gandlasaivignesh@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+<a href="https://www.linkedin.com/in/gandla-saivignesh-b36a46301">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="https://saivignesh-ai-portfoli.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+
+</div>
+```
 
 ---
 
