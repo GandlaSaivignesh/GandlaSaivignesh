@@ -9,20 +9,19 @@
 
 <div align="center">
 
-<a href="mailto:gandlasaivignesh@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-</a>
+[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gandlasaivignesh@gmail.com)
 
-<a href="https://www.linkedin.com/in/gandla-saivignesh-b36a46301">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gandla-saivignesh-b36a46301)
 
-<a href="https://saivignesh-ai-portfoli.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://saivignesh-ai-portfoli.netlify.app/)
 
-<br><br>
+<br>
 
+📧 gandlasaivignesh@gmail.com
+
+🌐 https://saivignesh-ai-portfoli.netlify.app/
+
+</div>
 📧 **Email:** gandlasaivignesh@gmail.com
 
 💼 **LinkedIn:** https://www.linkedin.com/in/gandla-saivignesh-b36a46301
