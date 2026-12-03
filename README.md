@@ -8,11 +8,10 @@
 
 📍 Hyderabad, Telangana, India
 
-```html
 <div align="center">
 
 <a href="mailto:gandlasaivignesh@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
 </a>
 
 <a href="https://www.linkedin.com/in/gandla-saivignesh-b36a46301">
@@ -23,8 +22,15 @@
   <img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
 </a>
 
+<br><br>
+
+📧 **Email:** gandlasaivignesh@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/gandla-saivignesh-b36a46301
+
+🌐 **Portfolio:** https://saivignesh-ai-portfoli.netlify.app/
+
 </div>
-```
 
 ---
 
@@ -50,14 +56,6 @@ My experience includes software development internships, application testing, de
 ---
 
 ## 🛠️ Technical Skills
-
-### Programming Languages
-
-\<p>
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
-\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java">
-\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="SQL">
-\</p>## 🛠️ Technical Skills
 
 ### Programming Languages
 Python • Java • SQL
