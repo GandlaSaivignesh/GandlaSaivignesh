@@ -102,29 +102,32 @@ Text comparison application to identify similarities between different text docu
 
 ---
 
-## 🎯 Opportunities
-
+🎯 Opportunities
 I'm always open to connecting with developers, recruiters, technology enthusiasts, and professionals. I'm interested in opportunities involving:
 
-- Python Development
-- AI/ML & Deep Learning
-- Data Analytics
-- Software Development
-- Entry-level technology roles
+Python Development
+AI/ML & Deep Learning
+Data Analytics
+Software Development
+Entry-level technology roles
+📫 Let's Connect
+I'm open to opportunities in Python Development, AI/ML, Data Analytics, and Software Development roles. Let's discuss how we can collaborate!
 
----
+📧 Email: gandlasaivignesh@gmail.com
+📱 Phone: +91 93468 13018
+💼 LinkedIn: linkedin.com/in/gandla-saivignesh-b36a46301
+🌐 Portfolio: saivignesh-ai-portfoli.netlify.app
 
-<div align="center">
 
-<a href="mailto:gandlasaivignesh@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-<a href="tel:+919346813018"><img src="https://img.shields.io/badge/Phone-+91_93468_13018-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"></a>
 
-<a href="https://www.linkedin.com/in/gandla-saivignesh-b36a46301"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
-<a href="https://saivignesh-ai-portfoli.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 
-<br><br>
+
+
+Thanks for visiting my profile!
+
+Learning • Building • Improving • Growing
 
 **Thanks for visiting my profile!**
 
@@ -134,12 +137,3 @@ I'm always open to connecting with developers, recruiters, technology enthusiast
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=gandlasaivignesh&show_icons=true&theme=default& counts_cache=43200&include_all_commits=true&hide_rank=true" alt="GitHub Stats">
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gandlasaiveng&layout=compact&theme=default&hide_rank=true&counts_cache=43200" alt="Top Languages">
-</p>
