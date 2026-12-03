@@ -215,13 +215,19 @@ I'm always open to connecting with developers, recruiters, technology enthusiast
 
 \<div align="center">
 
-\<a href="mailto\:gandlasaivignesh\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">
+\<a href="mailto\:gandlasaivignesh\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"> \</a>
+
+\<a href="tel:+919346813018">
+\<img src="[https://img.shields.io/badge/Phone-+91_93468_13018-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/Phone-+91_93468_13018-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="Phone">
 \</a>
 
-\<a href="[https://www.linkedin.com/in/gandla-saivignesh-b36a46301](https://www.linkedin.com/in/gandla-saivignesh-b36a46301)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"> \</a>
+\<a href="[https://www.linkedin.com/in/gandla-saivignesh-b36a46301](https://www.linkedin.com/in/gandla-saivignesh-b36a46301)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
+\</a>
 
-\<a href="[https://saivignesh-ai-portfoli.netlify.app/](https://saivignesh-ai-portfoli.netlify.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"> \</a>
+\<a href="[https://saivignesh-ai-portfoli.netlify.app/](https://saivignesh-ai-portfoli.netlify.app/)">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio">
+\</a>
 
 \<br>\<br>
 
@@ -232,4 +238,6 @@ I'm always open to connecting with developers, recruiters, technology enthusiast
 \</div>
 
 ---
+
+
 
