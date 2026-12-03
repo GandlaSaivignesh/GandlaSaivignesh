@@ -21,8 +21,8 @@ My experience includes software development internships, application testing, de
 **Diploma** – Computer Science Engineering
 *Kshatriya Engineering College, Nizamabad* | 2023 | CGPA: 8.50
 
- **SSC   -Zilla parishad High Scool |2020| GPA:10 
----
+ **SSC** -Zilla parishad High Scool |2020| GPA:10 
+
 
 ## 🛠️ Technical Skills
 
@@ -116,7 +116,7 @@ Entry-level technology roles
 
 
 
-📫 **Let's Connect**
+📫**Let's Connect**
 
 📧 Email: gandlasaivignesh@gmail.com
 
