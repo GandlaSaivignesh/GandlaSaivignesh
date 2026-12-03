@@ -1,27 +1,17 @@
 
-```markdown
 <h1 align="center">Hi, I'm Saivignesh Gandla 👋</h1>
 
 <h3 align="center">AI & Machine Learning Graduate | Python Developer | Data Analytics</h3>
 
-<p align="center">
-  📍 Hyderabad, Telangana, India
-</p>
+<p align="center">📍 Hyderabad, Telangana, India</p>
 
 <p align="center">
-  <a href="mailto:gandlasaivignesh@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://www.linkedin.com/in/gandla-saivignesh-b36a46301">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://saivignesh-ai-portfoli.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
-  </a>
+<a href="mailto:gandlasaivignesh@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+<a href="https://www.linkedin.com/in/gandla-saivignesh-b36a46301"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://saivignesh-ai-portfoli.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 </p>
 
 ---
-```
 
 ## 👨‍💻 About Me
 
