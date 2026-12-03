@@ -119,9 +119,13 @@ Entry-level technology roles
 📫 **Let's Connect**
 
 📧 Email: gandlasaivignesh@gmail.com
+
 📱 Phone: +91 93468 13018
+
 💼 LinkedIn: linkedin.com/in/gandla-saivignesh-b36a46301
+
 🌐 Portfolio: saivignesh-ai-portfoli.netlify.app
+
 
 
 
@@ -131,7 +135,6 @@ Learning • Building • Improving • Growing
 
 **Thanks for visiting my profile!**
 
-*Learning • Building • Improving • Growing*
 
 </div>
 
