@@ -116,8 +116,7 @@ Entry-level technology roles
 
 
 
-📫 Let's Connect
-I'm open to opportunities in Python Development, AI/ML, Data Analytics, and Software Development roles. Let's discuss how we can collaborate!
+📫 **Let's Connect**
 
 📧 Email: gandlasaivignesh@gmail.com
 📱 Phone: +91 93468 13018
