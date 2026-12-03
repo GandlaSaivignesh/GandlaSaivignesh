@@ -1,188 +1,92 @@
+# Saivignesh Gandla
 
-<h1 align="center">Hi, I'm Saivignesh Gandla 👋</h1>
+**AI & Machine Learning Graduate | Python Developer | Data Analytics**
 
-<h3 align="center">AI & Machine Learning Graduate | Python Developer | Data Analytics</h3>
-
-<p align="center">📍 Hyderabad, Telangana, India</p>
-
-<p align="center">
-<a href="mailto:gandlasaivignesh@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-<a href="https://www.linkedin.com/in/gandla-saivignesh-b36a46301"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://saivignesh-ai-portfoli.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-</p>
+📍 Hyderabad, Telangana, India
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning, interested in developing practical software applications and data-driven solutions.
-
-I enjoy working with Python, exploring AI technologies, building applications, analyzing datasets, and solving real-world problems through technology.
+I'm a Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning, interested in developing practical software applications and data-driven solutions. I enjoy working with Python, exploring AI technologies, building applications, analyzing datasets, and solving real-world problems through technology.
 
 My experience includes software development internships, application testing, debugging, API integration, database operations, machine learning projects, and NLP-based applications.
-
-### What I Work On
-
-- Developing Python-based applications and software solutions.
-- Building machine learning models for predictive analysis.
-- Exploring Natural Language Processing (NLP) and AI-powered applications.
-- Performing data preprocessing, analysis, and model evaluation.
-- Developing application workflows and integrating REST APIs.
-- Working with relational databases and structured datasets.
-- Testing, debugging, and improving application functionality.
-- Exploring emerging technologies and improving development skills.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
-Python • Java • SQL
+- Python • Java • SQL
 
 ### AI, Machine Learning & Data Analytics
-Pandas • NumPy • Scikit-learn • XGBoost • NLP • Data Preprocessing • Exploratory Data Analysis • Predictive Modelling • Model Evaluation
+- Pandas • NumPy • Scikit-learn • XGBoost • NLP • Data Preprocessing • Exploratory Data Analysis • Predictive Modelling • Model Evaluation
 
 ### Application Development
-Python Application Development • Streamlit • FastAPI • REST APIs
+- Python Application Development • Streamlit • FastAPI • REST APIs
 
 ### Databases
-MySQL • PostgreSQL • SQLite
+- MySQL • PostgreSQL • SQLite
 
 ### Developer Tools
-Git • GitHub • Docker • Jupyter Notebook • Visual Studio Code
+- Git • GitHub • Docker • Jupyter Notebook • Visual Studio Code
 
 ---
 
-## 🚀 Projects & Development Work
+## 🚀 Selected Projects
 
-### 1. Equipment Monitoring Using Machine Learning
+### 1. [Equipment Monitoring Using Machine Learning](https://github.com/gandlasaivignesh/equipment-monitoring)
+Machine learning project analyzing equipment sensor data and predicting potential equipment faults using XGBoost.
 
-Developed a machine learning project focused on analyzing equipment-related data and predicting potential equipment faults.
+**Tech:** Python, Pandas, NumPy, XGBoost, Scikit-learn
 
-**Key Contributions:**
+### 2. [Resume Screening System Using NLP](https://github.com/gandlasaivignesh/resume-screening)
+Application to analyze resumes and compare their content against job descriptions using TF-IDF and text similarity techniques.
 
-- Worked with equipment sensor datasets.
-- Performed data preprocessing and feature preparation.
-- Applied XGBoost for predictive modelling.
-- Analyzed vibration, temperature, and acoustic measurements.
-- Evaluated machine learning model performance.
+**Tech:** Python, NLP, TF-IDF, Streamlit, PyPDF2
 
-**Technologies:** Python, Pandas, NumPy, XGBoost, Scikit-learn.
+### 3. [Student Performance Prediction](https://github.com/gandlasaivignesh/student-performance)
+Machine learning project to estimate student performance using educational datasets with data cleaning and imputation techniques.
 
-### 2. Resume Screening System Using NLP
+**Tech:** Python, Pandas, NumPy, Scikit-learn
 
-Developed an application to analyze resumes and compare their content against job descriptions.
+### 4. [AI-Enhanced Quiz Generator](https://github.com/gandlasaivignesh/quiz-generator)
+Python-based quiz-generation application using Streamlit and Gemini API for AI-powered question generation.
 
-**Key Contributions:**
+**Tech:** Python, Streamlit, NLP, Gemini API, SQLite
 
-- Implemented resume text extraction.
-- Applied TF-IDF and text similarity techniques.
-- Compared resume content with job requirements.
-- Worked on document processing and analysis.
-- Developed the application interface using Streamlit.
+### 5. [Plagiarism Checker Using NLP](https://github.com/gandlasaiveng/plagiarism-checker)
+Text comparison application to identify similarities between different text documents using NLP-based similarity techniques.
 
-**Technologies:** Python, NLP, TF-IDF, Streamlit, PyPDF2.
-
-### 3. Student Performance Prediction
-
-Developed a machine learning project to estimate student performance using educational datasets.
-
-**Key Contributions:**
-
-- Prepared and processed datasets.
-- Applied data cleaning and imputation techniques.
-- Explored relationships between input features.
-- Developed predictive modelling workflows.
-- Evaluated model outputs.
-
-**Technologies:** Python, Pandas, NumPy, Scikit-learn.
-
-### 4. AI-Enhanced Quiz Generator
-
-**Project Internship | FSF Global IT Solutions**
-
-Worked on a Python-based quiz-generation application designed to generate questions from educational content.
-
-**Key Contributions:**
-
-- Developed application functionality using Streamlit.
-- Worked with NLP-based content processing.
-- Integrated Gemini API for AI-powered question generation.
-- Used SQLite for application data storage.
-- Worked on question generation and difficulty levels.
-- Supported testing and technical documentation.
-
-**Technologies:** Python, Streamlit, NLP, Gemini API, SQLite.
-
-### 5. Plagiarism Checker Using NLP
-
-Worked on a text comparison application to identify similarities between different text documents.
-
-**Key Contributions:**
-
-- Processed and compared text content.
-- Explored NLP-based similarity techniques.
-- Worked on identifying matching text patterns.
-
-**Technologies:** Python, NLP, Text Processing.
-
-### 6. Grammar Checker
-
-Worked on an application designed to identify grammar and writing issues in text.
-
-**Key Contributions:**
-
-- Worked on text input and processing.
-- Explored grammar issue identification.
-- Focused on improving written content quality.
+**Tech:** Python, NLP, Text Processing
 
 ---
 
 ## 💼 Internship Experience
 
 ### Software Engineering Intern – AI Application Developer
-
 **TM Cloud Solutions LLC | May 2026 – August 2026**
-
-Worked on an AI-powered career platform designed to assist job seekers with resume optimization and job application workflows.
-
-**Responsibilities and Contributions:**
-
-- Worked on application workflows and frontend improvements.
-- Contributed to resume-related features and application functionality.
-- Worked with Python and FastAPI backend integration.
-- Used PostgreSQL for structured data management.
-- Worked with LangGraph and OpenAI APIs for AI-powered workflows.
-- Supported application testing, debugging, and troubleshooting.
-- Used Git for version control and development collaboration.
-
-**Technologies:** Python, FastAPI, PostgreSQL, LangGraph, OpenAI APIs, Git.
+- Worked on an AI-powered career platform for resume optimization and job application workflows
+- Contributed to Python FastAPI backend integration with PostgreSQL
+- Integrated LangGraph and OpenAI APIs for AI-powered workflows
+- Supported application testing, debugging, and troubleshooting
 
 ### Project Intern – AI-Enhanced Quiz Generator
-
 **FSF Global IT Solutions**
-
-- Worked on a Python-based quiz-generation application.
-- Used NLP techniques for educational content processing.
-- Worked with Streamlit and SQLite.
-- Integrated AI-powered question-generation functionality.
-- Supported application testing and technical documentation.
+- Developed Python-based quiz-generation application with Streamlit
+- Implemented NLP techniques for educational content processing
+- Integrated Gemini API for AI-powered question generation
+- Used SQLite for application data storage
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Technology (B.Tech)**
+**Bachelor of Technology (B.Tech)** – Computer Science and Engineering, Artificial Intelligence & Machine Learning
+*Sphoorthy Engineering College, Hyderabad* | 2026 | CGPA: 8.00/10
 
-Computer Science and Engineering – Artificial Intelligence & Machine Learning
-Sphoorthy Engineering College, Hyderabad
-2026 | CGPA: 8.00/10
-
-**Diploma**
-
-Computer Science Engineering
-Kshatriya Engineering College, Nizamabad
-2023 | CGPA: 8.50/10
+**Diploma** – Computer Science Engineering
+*Kshatriya Engineering College, Nizamabad* | 2023 | CGPA: 8.50/10
 
 ---
 
@@ -198,18 +102,17 @@ Kshatriya Engineering College, Nizamabad
 
 ---
 
-## 🎯 Beyond Coding
+## 🎯 Opportunities
 
-- **Creative Talks:** Creating Telugu short-form stories, developing story ideas, writing dialogues, and exploring digital storytelling.
-- **Content Creation:** Interested in creating engaging digital content and experimenting with creative formats.
-- **Technology Exploration:** Exploring new AI tools, software technologies, and development approaches.
-- **Continuous Learning:** Improving programming, analytical thinking, and problem-solving skills.
+I'm always open to connecting with developers, recruiters, technology enthusiasts, and professionals. I'm interested in opportunities involving:
+
+- Python Development
+- AI/ML & Deep Learning
+- Data Analytics
+- Software Development
+- Entry-level technology roles
 
 ---
-
-#I'm interested in opportunities involving Python Development, AI/ML, Data Analytics, Software Development, and entry-level technology roles.
-
-I'm always open to connecting with developers, recruiters, technology enthusiasts, and professionals.
 
 <div align="center">
 
@@ -231,3 +134,12 @@ I'm always open to connecting with developers, recruiters, technology enthusiast
 
 ---
 
+## 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=gandlasaivignesh&show_icons=true&theme=default& counts_cache=43200&include_all_commits=true&hide_rank=true" alt="GitHub Stats">
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gandlasaiveng&layout=compact&theme=default&hide_rank=true&counts_cache=43200" alt="Top Languages">
+</p>
