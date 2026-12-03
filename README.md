@@ -1,36 +1,27 @@
 
-# Hi, I'm Saivignesh Gandla 👋
+```markdown
+<h1 align="center">Hi, I'm Saivignesh Gandla 👋</h1>
 
-### AI & Machine Learning Graduate | Python Developer | Data Analytics
+<h3 align="center">AI & Machine Learning Graduate | Python Developer | Data Analytics</h3>
 
-**Building practical applications through Python, AI, Machine Learning and Software Development.**
+<p align="center">
+  📍 Hyderabad, Telangana, India
+</p>
 
-📍 Hyderabad, Telangana, India
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gandlasaivignesh@gmail.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gandla-saivignesh-b36a46301)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://saivignesh-ai-portfoli.netlify.app/)
-
-<br>
-
-📧 gandlasaivignesh@gmail.com
-
-🌐 https://saivignesh-ai-portfoli.netlify.app/
-
-</div>
-📧 **Email:** gandlasaivignesh@gmail.com
-
-💼 **LinkedIn:** https://www.linkedin.com/in/gandla-saivignesh-b36a46301
-
-🌐 **Portfolio:** https://saivignesh-ai-portfoli.netlify.app/
-
-</div>
+<p align="center">
+  <a href="mailto:gandlasaivignesh@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  <a href="https://www.linkedin.com/in/gandla-saivignesh-b36a46301">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://saivignesh-ai-portfoli.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  </a>
+</p>
 
 ---
+```
 
 ## 👨‍💻 About Me
 
