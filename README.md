@@ -12,6 +12,16 @@ I'm a Computer Science and Engineering graduate specializing in Artificial Intel
 
 My experience includes software development internships, application testing, debugging, API integration, database operations, machine learning projects, and NLP-based applications.
 
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech)** – Computer Science and Engineering, Artificial Intelligence & Machine Learning
+*Sphoorthy Engineering College, Hyderabad* | 2026 | CGPA: 8.00
+
+**Diploma** – Computer Science Engineering
+*Kshatriya Engineering College, Nizamabad* | 2023 | CGPA: 8.50
+
+ **SSC   -Zilla parishad High Scool |2020| GPA:10 
 ---
 
 ## 🛠️ Technical Skills
@@ -30,6 +40,24 @@ My experience includes software development internships, application testing, de
 
 ### Developer Tools
 - Git • GitHub • Docker • Jupyter Notebook • Visual Studio Code
+
+---
+
+## 💼 Internship Experience
+
+### Software Engineering Intern – AI Application Developer
+**TM Cloud Solutions LLC | May 2026 – August 2026**
+- Worked on an AI-powered career platform for resume optimization and job application workflows
+- Contributed to Python FastAPI backend integration with PostgreSQL
+- Integrated LangGraph and OpenAI APIs for AI-powered workflows
+- Supported application testing, debugging, and troubleshooting
+
+### Project Intern – AI-Enhanced Quiz Generator
+**FSF Global IT Solutions**
+- Developed Python-based quiz-generation application with Streamlit
+- Implemented NLP techniques for educational content processing
+- Integrated Gemini API for AI-powered question generation
+- Used SQLite for application data storage
 
 ---
 
@@ -62,33 +90,6 @@ Text comparison application to identify similarities between different text docu
 
 ---
 
-## 💼 Internship Experience
-
-### Software Engineering Intern – AI Application Developer
-**TM Cloud Solutions LLC | May 2026 – August 2026**
-- Worked on an AI-powered career platform for resume optimization and job application workflows
-- Contributed to Python FastAPI backend integration with PostgreSQL
-- Integrated LangGraph and OpenAI APIs for AI-powered workflows
-- Supported application testing, debugging, and troubleshooting
-
-### Project Intern – AI-Enhanced Quiz Generator
-**FSF Global IT Solutions**
-- Developed Python-based quiz-generation application with Streamlit
-- Implemented NLP techniques for educational content processing
-- Integrated Gemini API for AI-powered question generation
-- Used SQLite for application data storage
-
----
-
-## 🎓 Education
-
-**Bachelor of Technology (B.Tech)** – Computer Science and Engineering, Artificial Intelligence & Machine Learning
-*Sphoorthy Engineering College, Hyderabad* | 2026 | CGPA: 8.00/10
-
-**Diploma** – Computer Science Engineering
-*Kshatriya Engineering College, Nizamabad* | 2023 | CGPA: 8.50/10
-
----
 
 ## 📜 Certifications
 
@@ -103,6 +104,7 @@ Text comparison application to identify similarities between different text docu
 ---
 
 🎯 Opportunities
+
 I'm always open to connecting with developers, recruiters, technology enthusiasts, and professionals. I'm interested in opportunities involving:
 
 Python Development
@@ -110,6 +112,10 @@ AI/ML & Deep Learning
 Data Analytics
 Software Development
 Entry-level technology roles
+
+
+
+
 📫 Let's Connect
 I'm open to opportunities in Python Development, AI/ML, Data Analytics, and Software Development roles. Let's discuss how we can collaborate!
 
@@ -117,11 +123,6 @@ I'm open to opportunities in Python Development, AI/ML, Data Analytics, and Soft
 📱 Phone: +91 93468 13018
 💼 LinkedIn: linkedin.com/in/gandla-saivignesh-b36a46301
 🌐 Portfolio: saivignesh-ai-portfoli.netlify.app
-
-
-
-
-
 
 
 
