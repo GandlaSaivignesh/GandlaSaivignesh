@@ -8,8 +8,8 @@
 
 📍 Hyderabad, Telangana, India
 
-\<a href="mailto\:gandlasaivignesh\@gmail.com">Email\</a> •
-\<a href="[https://www.linkedin.com/in/gandla-saivignesh-b36a46301](https://www.linkedin.com/in/gandla-saivignesh-b36a46301)">LinkedIn\</a> •
+\<a href="mailto\:gandlasaivignesh\@gmail.com">Email\</a>  • 
+\<a href="[https://www.linkedin.com/in/gandla-saivignesh-b36a46301](https://www.linkedin.com/in/gandla-saivignesh-b36a46301)">LinkedIn\</a>  • 
 \<a href="[https://saivignesh-ai-portfoli.netlify.app/](https://saivignesh-ai-portfoli.netlify.app/)">Portfolio\</a>
 
 \</div>
@@ -18,39 +18,43 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning, with an interest in developing practical software applications and data-driven solutions.
+I'm a Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning, interested in developing practical software applications and data-driven solutions.
 
 I enjoy working with Python, exploring AI technologies, building applications, analyzing datasets, and solving real-world problems through technology.
 
 My experience includes software development internships, application testing, debugging, API integration, database operations, machine learning projects, and NLP-based applications.
 
-**What I work on:**
+### What I Work On
 
 - Developing Python-based applications and software solutions.
 - Building machine learning models for predictive analysis.
 - Exploring Natural Language Processing (NLP) and AI-powered applications.
-- Working with data preprocessing, analysis and model evaluation.
+- Performing data preprocessing, analysis, and model evaluation.
 - Developing application workflows and integrating REST APIs.
 - Working with relational databases and structured datasets.
-- Testing, debugging and improving application functionality.
-- Learning new technologies and continuously improving my development skills.
+- Testing, debugging, and improving application functionality.
+- Exploring emerging technologies and improving development skills.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### Programming Languages
 
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java">
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="SQL">
+\</p>
 
-\
+### AI, Machine Learning & Data Analytics
 
-
-**AI, Machine Learning & Data Analytics**
-
-
-
-\
-
+\<p>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas">
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy">
+\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn">
+\<img src="[https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)" alt="XGBoost">
+\</p>
 
 - Data preprocessing and cleaning
 - Exploratory Data Analysis
@@ -59,98 +63,59 @@ My experience includes software development internships, application testing, de
 - Natural Language Processing
 - Model evaluation and performance analysis
 
-**Application Development**
+### Application Development
 
+\<p>
+\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit">
+\<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI">
+\<img src="[https://img.shields.io/badge/REST_API-005571?style=for-the-badge](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)" alt="REST API">
+\</p>
 
-\
+### Databases
 
+\<p> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"> \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"> \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite"> \</p>
 
-**Databases**
+### Developer Tools
 
-
-\
-
-
-**Developer Tools**
-
-
-
-
-\
-
+\<p> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"> \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" alt="Docker"> \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" alt="Jupyter Notebook"> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"> \</p>
 
 ---
 
 ## 🚀 Projects & Development Work
 
-### 1. AI-Powered Career Agent Platform
-
-**Internship Project | TM Cloud Solutions LLC**
-
-Contributing to the development of an AI-powered career platform designed to assist job seekers with resume optimization and job application workflows.
-
-**Work and technologies:**
-
-- Worked on application workflows and frontend improvements.
-- Contributed to resume-related features and application functionality.
-- Worked with Python and FastAPI backend integration.
-- Used PostgreSQL for structured data management.
-- Worked with LangGraph and OpenAI APIs for AI-powered workflows.
-- Supported application testing, debugging and improvements.
-- Worked with Git for version control and collaboration.
-
-**Technologies:** Python, FastAPI, PostgreSQL, LangGraph, OpenAI APIs, Git.
-
-### 2. Equipment Monitoring Using Machine Learning
+### 1. Equipment Monitoring Using Machine Learning
 
 Developed a machine learning project focused on analyzing equipment-related data and predicting potential equipment faults.
 
-**Work and technologies:**
+**Key Contributions:**
 
 - Worked with equipment sensor datasets.
 - Performed data preprocessing and feature preparation.
 - Applied XGBoost for predictive modelling.
-- Analyzed vibration, temperature and acoustic measurements.
-- Evaluated model performance.
+- Analyzed vibration, temperature, and acoustic measurements.
+- Evaluated machine learning model performance.
 
 **Technologies:** Python, Pandas, NumPy, XGBoost, Scikit-learn.
 
-### 3. Resume Screening System Using NLP
+### 2. Resume Screening System Using NLP
 
 Developed an application to analyze resumes and compare their content against job descriptions.
 
-**Work and technologies:**
+**Key Contributions:**
 
 - Implemented resume text extraction.
 - Applied TF-IDF and text similarity techniques.
 - Compared resume content with job requirements.
 - Worked on document processing and analysis.
-- Used Streamlit to build the application interface.
+- Developed the application interface using Streamlit.
 
 **Technologies:** Python, NLP, TF-IDF, Streamlit, PyPDF2.
 
-### 4. AI-Enhanced Quiz Generator
-
-**Project Internship | FSF Global IT Solutions**
-
-Worked on a Python-based quiz-generation application designed to generate questions from educational content.
-
-**Work and technologies:**
-
-- Developed application functionality using Streamlit.
-- Worked with NLP-based content processing.
-- Integrated Gemini API for AI-powered question generation.
-- Used SQLite for storing application data.
-- Worked on question generation and difficulty levels.
-- Supported testing and technical documentation.
-
-**Technologies:** Python, Streamlit, NLP, Gemini API, SQLite.
-
-### 5. Student Performance Prediction
+### 3. Student Performance Prediction
 
 Developed a machine learning project to estimate student performance using educational datasets.
 
-**Work and technologies:**
+**Key Contributions:**
 
 - Prepared and processed datasets.
 - Applied data cleaning and imputation techniques.
@@ -160,11 +125,28 @@ Developed a machine learning project to estimate student performance using educa
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn.
 
-### 6. Plagiarism Checker Using NLP
+### 4. AI-Enhanced Quiz Generator
+
+**Project Internship | FSF Global IT Solutions**
+
+Worked on a Python-based quiz-generation application designed to generate questions from educational content.
+
+**Key Contributions:**
+
+- Developed application functionality using Streamlit.
+- Worked with NLP-based content processing.
+- Integrated Gemini API for AI-powered question generation.
+- Used SQLite for application data storage.
+- Worked on question generation and difficulty levels.
+- Supported testing and technical documentation.
+
+**Technologies:** Python, Streamlit, NLP, Gemini API, SQLite.
+
+### 5. Plagiarism Checker Using NLP
 
 Worked on a text comparison application to identify similarities between different text documents.
 
-**Work and technologies:**
+**Key Contributions:**
 
 - Processed and compared text content.
 - Explored NLP-based similarity techniques.
@@ -172,11 +154,11 @@ Worked on a text comparison application to identify similarities between differe
 
 **Technologies:** Python, NLP, Text Processing.
 
-### 7. Grammar Checker
+### 6. Grammar Checker
 
-Developed an application concept focused on identifying grammar and writing issues in text.
+Worked on an application designed to identify grammar and writing issues in text.
 
-**Work and technologies:**
+**Key Contributions:**
 
 - Worked on text input and processing.
 - Explored grammar issue identification.
@@ -190,13 +172,19 @@ Developed an application concept focused on identifying grammar and writing issu
 
 **TM Cloud Solutions LLC | May 2026 – August 2026**
 
-- Contributing to an AI-powered career platform.
-- Working on application workflows and feature improvements.
-- Developing and integrating application functionality.
-- Working with Python, FastAPI and PostgreSQL.
-- Exploring AI workflow integration using LangGraph and OpenAI APIs.
-- Supporting testing, debugging and troubleshooting.
-- Collaborating through Git-based development workflows.
+Worked on an AI-powered career platform designed to assist job seekers with resume optimization and job application workflows.
+
+**Responsibilities and Contributions:**
+
+- Worked on application workflows and frontend improvements.
+- Contributed to resume-related features and application functionality.
+- Worked with Python and FastAPI backend integration.
+- Used PostgreSQL for structured data management.
+- Worked with LangGraph and OpenAI APIs for AI-powered workflows.
+- Supported application testing, debugging, and troubleshooting.
+- Used Git for version control and development collaboration.
+
+**Technologies:** Python, FastAPI, PostgreSQL, LangGraph, OpenAI APIs, Git.
 
 ### Project Intern – AI-Enhanced Quiz Generator
 
@@ -240,26 +228,28 @@ Kshatriya Engineering College, Nizamabad
 
 ## 🎯 Beyond Coding
 
-- **Creative Talks:** Creating Telugu short-form stories, developing story ideas, writing dialogues and exploring digital storytelling.
+- **Creative Talks:** Creating Telugu short-form stories, developing story ideas, writing dialogues, and exploring digital storytelling.
 - **Content Creation:** Interested in creating engaging digital content and experimenting with creative formats.
-- **Technology Exploration:** Exploring new AI tools, software technologies and development approaches.
-- **Continuous Learning:** Improving programming, analytical thinking and problem-solving skills.
+- **Technology Exploration:** Exploring new AI tools, software technologies, and development approaches.
+- **Continuous Learning:** Improving programming, analytical thinking, and problem-solving skills.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in opportunities involving Python Development, AI/ML, Data Analytics, Software Development and entry-level technology roles.
+I'm interested in opportunities involving Python Development, AI/ML, Data Analytics, Software Development, and entry-level technology roles.
 
-I'm always open to connecting with developers, recruiters, technology enthusiasts and professionals.
+I'm always open to connecting with developers, recruiters, technology enthusiasts, and professionals.
 
 \<div align="center">
 
-\<a href="mailto\:gandlasaivignesh\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"> \</a>
+\<a href="mailto\:gandlasaivignesh\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">
+\</a>
 
-\<a href="[https://www.linkedin.com/in/gandla-saivignesh-b36a46301](https://www.linkedin.com/in/gandla-saivignesh-b36a46301)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"> \</a>
+\<a href="[https://www.linkedin.com/in/gandla-saivignesh-b36a46301](https://www.linkedin.com/in/gandla-saivignesh-b36a46301)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"> \</a>
 
-\<a href="[https://saivignesh-ai-portfoli.netlify.app/](https://saivignesh-ai-portfoli.netlify.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge\&logo=vercel\&logoColor=white)"> \</a>
+\<a href="[https://saivignesh-ai-portfoli.netlify.app/](https://saivignesh-ai-portfoli.netlify.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"> \</a>
 
 \<br>\<br>
 
@@ -268,3 +258,33 @@ I'm always open to connecting with developers, recruiters, technology enthusiast
 *Learning • Building • Improving • Growing*
 
 \</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in opportunities involving Python Development, AI/ML, Data Analytics, Software Development, and entry-level technology roles.
+
+I'm always open to connecting with developers, recruiters, technology enthusiasts, and professionals.
+
+<div align="center">
+
+<a href="mailto:gandlasaivignesh@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+<a href="https://www.linkedin.com/in/gandla-saivignesh-b36a46301">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="https://saivignesh-ai-portfoli.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+
+<br><br>
+
+### Thanks for visiting my profile! 👋
+
+**Learning • Building • Improving • Growing**
+
+</div>
